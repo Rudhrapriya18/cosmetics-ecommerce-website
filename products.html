@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lumina Cosmetics | Products</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navbar -->
+    <header class="navbar">
+        <div class="logo">
+            <h2>Lumina</h2>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="products.html" class="active">Products</a></li>
+                <li><a href="contact.html">Contact Us</a></li>
+            </ul>
+        </nav>
+        <div class="cart-icon">
+            <a href="cart.html">Cart (<span id="cart-count">0</span>)</a>
+        </div>
+    </header>
+
+    <!-- Products Section -->
+    <section class="products-section">
+        <h2 class="section-title">Our Collection</h2>
+        
+        <!-- Filter Controls -->
+        <div class="filter-controls">
+            <button class="filter-btn active" onclick="filterProducts('all')">All</button>
+            <button class="filter-btn" onclick="filterProducts('lips')">Lips</button>
+            <button class="filter-btn" onclick="filterProducts('face')">Face</button>
+            <button class="filter-btn" onclick="filterProducts('eyes')">Eyes</button>
+            <button class="filter-btn" onclick="filterProducts('skincare')">Skincare</button>
+        </div>
+
+        <div class="product-grid" id="product-grid-container">
+            <!-- Products will be injected here by products.js -->
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 Lumina Cosmetics. All rights reserved.</p>
+    </footer>
+
+    <script src="js/products.js"></script>
+    <script src="js/script.js"></script>
+</body>
+</html>
